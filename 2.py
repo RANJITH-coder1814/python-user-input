@@ -1,0 +1,5 @@
+boy_name=input("enter boy name name >>")
+boy_age=int(input("age >>"))
+girl_name=input("enter girl name >> ")
+girl_age=int(input("age >>"))
+print( boy_name  +  "loves"  +  girl_name)
